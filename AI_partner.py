@@ -151,7 +151,7 @@ print(prompt)
 
 #AI模型接口
 client = OpenAI(
-    api_key = os.getenv("API_KEY"),
+    api_key = st.secrets["DEEPSEEK_API_KEY"],
     base_url="https://api.deepseek.com")
 
 #输入框
